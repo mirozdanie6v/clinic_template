@@ -8,14 +8,9 @@
 
 ## System overview
 
-```mermaid
-flowchart LR
-  A[Client passport] --> B[Build and validation]
-  C[External provider adapters] --> B
-  B --> D[Generated clinic model]
-  B --> E[Shared client data]
-  E --> F["Mini App and project-specific adapters"]
-```
+![clinic_template system overview](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/clinic_template.svg)
+
+[Editable Mermaid source](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/architecture/clinic_template.mmd)
 
 **Local verification:** `npm run validate:strategy -- clients/_template/passport.json` · `npm run build:client -- tests/fixtures/manual/passport.json`
 
