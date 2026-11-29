@@ -1,4 +1,27 @@
+![clinic_template — VIIVERSION engineering portfolio](https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/main/docs/assets/clinic-framework-cover.svg)
+
 # clinic_template
+
+**Reusable application framework** — Configuration-driven client application generation with a shared runtime model and optional external booking/data providers.
+
+[![GitHub Actions CI](https://github.com/mirozdanie6v/clinic_template/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mirozdanie6v/clinic_template/actions/workflows/ci.yml) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Engineering standards](https://github.com/mirozdanie6v/viiversion/blob/main/docs/engineering-handbook.md)
+
+## System overview
+
+```mermaid
+flowchart LR
+  A[Client passport] --> B[Build and validation]
+  C[External provider adapters] --> B
+  B --> D[Generated clinic model]
+  B --> E[Shared client data]
+  E --> F[Mini App / landing / AI / admin]
+```
+
+**Local verification:** `npm run validate:strategy -- clients/_template/passport.json` · `npm run build:client -- tests/fixtures/manual/passport.json`
+
+[Workflow history](https://github.com/mirozdanie6v/clinic_template/actions) · [Security contact](https://github.com/mirozdanie6v/viiversion/blob/main/SECURITY.md)
+
+---
 
 Universal Mini App and client-data template based on the AVE Clinic architecture.
 
