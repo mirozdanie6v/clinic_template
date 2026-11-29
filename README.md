@@ -1,6 +1,6 @@
 ![clinic_template — VIIVERSION engineering portfolio](https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/main/docs/assets/clinic-framework-cover.svg)
 
-# clinic_template
+# Clinic Application Framework
 
 **Reusable application framework** — Configuration-driven client application generation with a shared runtime model and optional external booking/data providers.
 
@@ -14,7 +14,7 @@ flowchart LR
   C[External provider adapters] --> B
   B --> D[Generated clinic model]
   B --> E[Shared client data]
-  E --> F[Mini App / landing / AI / admin]
+  E --> F["Mini App and project-specific adapters"]
 ```
 
 **Local verification:** `npm run validate:strategy -- clients/_template/passport.json` · `npm run build:client -- tests/fixtures/manual/passport.json`
@@ -32,6 +32,10 @@ Each client has one editable source of truth:
 `clients/<slug>/passport.json`
 
 The passport contains brand, contacts, locations, manual content, specialists, integrations and `dataSources` routing. External systems such as Altegio are optional providers.
+
+## Local setup
+
+Use Node.js 22 and npm, or the declared pnpm version in `package.json`. Install dependencies with `npm ci` before starting the Next.js shell using `npm run dev`. The generator commands below are Node.js scripts. Do not run provider sync against a real client without its integration configuration and authorization.
 
 ## Create a client prototype
 
