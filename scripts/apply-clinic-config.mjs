@@ -92,7 +92,7 @@ const runtimeClinic = {
 
 const appDataPath = path.join(root, "app-data.js");
 if (!fs.existsSync(appDataPath)) fail("app-data.js not found");
-let source = fs.readFileSync(appDataPath, "utf8");
+let source = fs.readFileSync(appDataPath, "utf8").replace(/\r\n/g, "\n");
 const replace = (regex, replacement, label) => {
   if (!regex.test(source)) fail(`app-data marker not found: ${label}`);
   regex.lastIndex = 0;
