@@ -8,7 +8,7 @@
 
 ## System overview
 
-![clinic_template system overview](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/clinic_template.svg?v=20261130.1)
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/clinic_template.png" width="744" alt="clinic_template system overview">
 
 [Editable Mermaid source](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/architecture/clinic_template.mmd)
 
