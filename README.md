@@ -54,3 +54,9 @@ Manual catalog and specialist data remain available inside the same passport, so
 Secrets belong only in environment variables. Never commit Telegram bot tokens, OpenAI keys, Cloudflare API tokens or other credentials.
 
 See `docs/CLIENT_PIPELINE.md` and `docs/DATA_SOURCES.md`.
+
+
+<!-- viiversion-case-library -->
+## Portfolio case
+
+[Product purpose, user journey and engineering evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/clinic-framework.md) · [All VIIVERSION cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
